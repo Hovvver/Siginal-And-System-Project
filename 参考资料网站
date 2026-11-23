@@ -7,3 +7,4 @@
 7. 一文带你读懂奈奎斯特采样定理: https://zhuanlan.zhihu.com/p/2019878382419068641
 *8. 一文讲透系列：在工程应用中使用python做FFT分析: https://blog.csdn.net/RockHill_001/article/details/127498135?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-2-127498135-blog-127562996.235%5Ev43%5Epc_blog_bottom_relevance_base4&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-2-127498135-blog-127562996.235%5Ev43%5Epc_blog_bottom_relevance_base4
 *9. Python中利用FFT（快速傅里叶变换）进行频谱分析: https://blog.csdn.net/weixin_43589323/article/details/127562996
+10. 补零、频谱泄露、栅栏效应的关系？： https://www.zhihu.com/question/288857925/answer/851575158
